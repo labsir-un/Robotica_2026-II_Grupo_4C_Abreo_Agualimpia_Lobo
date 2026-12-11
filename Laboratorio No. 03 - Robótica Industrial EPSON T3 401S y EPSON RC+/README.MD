@@ -1,4 +1,4 @@
-creo que la mas facil es por aca. # Práctica de Laboratorio No. 03: Programación y Control de Manipulador SCARA EPSON T3-401S
+# Práctica de Laboratorio No. 03: Programación y Control de Manipulador SCARA EPSON T3-401S
 
 - **Asignatura:** Robótica Industrial (2026-II)
 - **Equipo de Trabajo:** Grupo 4C
