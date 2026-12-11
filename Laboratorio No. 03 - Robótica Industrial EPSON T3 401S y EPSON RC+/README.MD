@@ -327,4 +327,4 @@ Fend
 ## 7. Anexos y Evidencia Multimedia
 
 - **Archivos del proyecto:** Adjuntos en la carpeta [`archivos/`](archivos/) de este repositorio ([`caballos.txt`](archivos/caballos.txt), evidencias fotográficas de la estación física y capturas del entorno EPSON RC+ 7.0).
-- **Video de simulación e implementación física:** `[Insertar aquí enlace del video con la intro oficial de LabSIR]`
+- **Video de simulación e implementación física:** ...
