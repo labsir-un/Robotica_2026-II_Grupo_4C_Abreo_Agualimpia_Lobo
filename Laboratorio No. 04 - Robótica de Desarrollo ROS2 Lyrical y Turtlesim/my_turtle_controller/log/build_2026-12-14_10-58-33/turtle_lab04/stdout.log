@@ -1,0 +1,23 @@
+running develop
+running egg_info
+creating turtle_lab04.egg-info
+writing turtle_lab04.egg-info/PKG-INFO
+writing dependency_links to turtle_lab04.egg-info/dependency_links.txt
+writing entry points to turtle_lab04.egg-info/entry_points.txt
+writing requirements to turtle_lab04.egg-info/requires.txt
+writing top-level names to turtle_lab04.egg-info/top_level.txt
+writing manifest file 'turtle_lab04.egg-info/SOURCES.txt'
+reading manifest file 'turtle_lab04.egg-info/SOURCES.txt'
+writing manifest file 'turtle_lab04.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/cristian/my_turtle_controller/install/turtle_lab04/lib/python3.14/site-packages/turtle-lab04.egg-link (link to .)
+Installing move_turtle script to /home/cristian/my_turtle_controller/install/turtle_lab04/lib/turtle_lab04
+Installing turtle_follower script to /home/cristian/my_turtle_controller/install/turtle_lab04/lib/turtle_lab04
+
+Installed /home/cristian/my_turtle_controller/build/turtle_lab04
+running symlink_data
+creating /home/cristian/my_turtle_controller/install/turtle_lab04/share/ament_index/resource_index/packages
+symbolically linking /home/cristian/my_turtle_controller/build/turtle_lab04/resource/turtle_lab04 -> /home/cristian/my_turtle_controller/install/turtle_lab04/share/ament_index/resource_index/packages
+symbolically linking /home/cristian/my_turtle_controller/build/turtle_lab04/package.xml -> /home/cristian/my_turtle_controller/install/turtle_lab04/share/turtle_lab04
+creating /home/cristian/my_turtle_controller/install/turtle_lab04/share/turtle_lab04/launch
+symbolically linking /home/cristian/my_turtle_controller/build/turtle_lab04/launch/lab04.launch.py -> /home/cristian/my_turtle_controller/install/turtle_lab04/share/turtle_lab04/launch

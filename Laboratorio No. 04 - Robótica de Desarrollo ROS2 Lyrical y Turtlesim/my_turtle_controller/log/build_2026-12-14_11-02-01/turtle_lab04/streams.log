@@ -1,0 +1,20 @@
+[1.111s] Invoking command in '/home/cristian/my_turtle_controller/build/turtle_lab04': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/cristian/my_turtle_controller/build/turtle_lab04/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/cristian/my_turtle_controller/install/turtle_lab04/lib/python3.14/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/cristian/my_turtle_controller/build/turtle_lab04/build --no-deps symlink_data
+[1.284s] /usr/lib/python3/dist-packages/setuptools/_distutils/dist.py:289: UserWarning: Unknown distribution option: 'tests_require'
+[1.284s]   warnings.warn(msg)
+[1.430s] running develop
+[1.609s] running egg_info
+[1.627s] writing turtle_lab04.egg-info/PKG-INFO
+[1.627s] writing dependency_links to turtle_lab04.egg-info/dependency_links.txt
+[1.627s] writing entry points to turtle_lab04.egg-info/entry_points.txt
+[1.628s] writing requirements to turtle_lab04.egg-info/requires.txt
+[1.628s] writing top-level names to turtle_lab04.egg-info/top_level.txt
+[1.666s] reading manifest file 'turtle_lab04.egg-info/SOURCES.txt'
+[1.667s] writing manifest file 'turtle_lab04.egg-info/SOURCES.txt'
+[1.685s] running build_ext
+[1.685s] Creating /home/cristian/my_turtle_controller/install/turtle_lab04/lib/python3.14/site-packages/turtle-lab04.egg-link (link to .)
+[1.686s] Installing move_turtle script to /home/cristian/my_turtle_controller/install/turtle_lab04/lib/turtle_lab04
+[1.686s] Installing turtle_follower script to /home/cristian/my_turtle_controller/install/turtle_lab04/lib/turtle_lab04
+[1.686s] 
+[1.686s] Installed /home/cristian/my_turtle_controller/build/turtle_lab04
+[1.686s] running symlink_data
+[1.724s] Invoked command in '/home/cristian/my_turtle_controller/build/turtle_lab04' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/cristian/my_turtle_controller/build/turtle_lab04/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/cristian/my_turtle_controller/install/turtle_lab04/lib/python3.14/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/cristian/my_turtle_controller/build/turtle_lab04/build --no-deps symlink_data

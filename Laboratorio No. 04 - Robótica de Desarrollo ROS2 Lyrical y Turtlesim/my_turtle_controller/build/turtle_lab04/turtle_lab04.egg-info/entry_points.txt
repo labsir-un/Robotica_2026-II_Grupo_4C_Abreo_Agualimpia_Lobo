@@ -1,0 +1,3 @@
+[console_scripts]
+move_turtle = turtle_lab04.move_turtle:main
+turtle_follower = turtle_lab04.turtle_follower:main

@@ -1,0 +1,13 @@
+Metadata-Version: 2.4
+Name: turtle_lab04
+Version: 0.0.1
+Summary: Laboratorio 04 ROS 2 Lyrical Luth - Turtlesim Lider-Seguidor
+Maintainer: Sharon, Cristian y Fabian
+Maintainer-email: equipo@unal.edu.co
+License: MIT
+Requires-Dist: setuptools
+Dynamic: license
+Dynamic: maintainer
+Dynamic: maintainer-email
+Dynamic: requires-dist
+Dynamic: summary
