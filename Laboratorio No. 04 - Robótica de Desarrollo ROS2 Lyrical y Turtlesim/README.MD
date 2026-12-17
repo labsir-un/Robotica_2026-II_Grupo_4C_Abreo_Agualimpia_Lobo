@@ -313,8 +313,8 @@ A continuación se describen los comandos de introspección utilizados para vali
 
 | Comando / Herramienta | Evidencia |
 | :--- | :--- |
-| ros2 node list y ros2 topic list | ![Nodos y Tópicos](my_turtle_controller/docs/images/01_nodes_topics_list.png) |
-| ros2 topic echo /turtle1/pose | ![Echo Pose](my_turtle_controller/docs/images/02_topic_echo_pose.png) |
+| ros2 node list y ros2 topic list | ![Nodos y Tópicos](imagenes/comando topicos.jpeg) |
+| ros2 topic echo /turtle1/pose | ![Echo Pose](imagenes/Coordenadas pose de la tortuga.jpeg) |
 | ros2 topic info /turtle1/cmd_vel y ros2 service list | ![Info y Servicios](my_turtle_controller/docs/images/03_topic_info_service_list.png) |
 | rqt_graph (Arquitectura completa) | ![RQT Graph](my_turtle_controller/docs/images/04_rqt_graph.png) |
 
