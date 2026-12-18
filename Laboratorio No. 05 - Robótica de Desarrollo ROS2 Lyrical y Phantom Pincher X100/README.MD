@@ -60,7 +60,7 @@ En la cinemática inversa se parte del punto que debe alcanzar la punta y de la 
 
 ## 6. Evidencia en video
 
-[Ver el video del Laboratorio](https://drive.google.com/drive/u/0/folders/192sBJTVlnuOhOu7j4QLC3K29N1m7vAr6)
+[Ver el video del Laboratorio](https://youtu.be/lBBJBZzvj-c)
 
 
 ## Conclusiones
