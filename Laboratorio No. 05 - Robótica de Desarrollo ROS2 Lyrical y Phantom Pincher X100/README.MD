@@ -93,7 +93,7 @@ El brazo ejecutó una secuencia de movimientos al ritmo de Pedro, con ocho golpe
 
 ## 6. Evidencia en video
 
-[Ver el video del Laboratorio](https://youtu.be/lBBJBZzvj-c)
+[Ver el video del Laboratorio](https://youtu.be/3WqOwdSUESg)
 
 ## Conclusiones
 
