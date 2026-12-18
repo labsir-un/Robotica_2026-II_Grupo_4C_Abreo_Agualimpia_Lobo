@@ -334,8 +334,8 @@ A continuación se describen los comandos de introspección utilizados para vali
 
 ## 9. Video Explicativo
 
-- **Enlace al video (máx. 10 min):** *(Insertar aquí el enlace de YouTube / Google Drive)*  
-- **Estructura cubierta:** Introducción oficial de LabSIR, presentación del equipo (Sharon, Cristian y Fabian), análisis técnico del código en Python (rclpy), demostración en vivo de control manual, figuras, iniciales y seguimiento líder-seguidor, revisión de arquitectura ROS 2 y conclusiones.
+- **Enlace al video:** *(Video de Youtube)*  
+
 
 ---
 
