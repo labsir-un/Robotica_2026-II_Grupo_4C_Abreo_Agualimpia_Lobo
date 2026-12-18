@@ -17,7 +17,7 @@ Trabajamos con el modelo del PhantomX Pincher X100 en Ubuntu 26.04 y ROS 2 Lyric
 El modelo del Pincher se armó a partir de la descripción Xacro y las mallas STL del material base de LabSIR. Las mallas muestran la forma de las piezas; la descripción del robot indica cómo se unen, sobre qué ejes se mueven y qué límites tiene el modelo. ROS 2 actualiza las posiciones articulares y RViz muestra la postura que resulta de esos valores.
 
 <p align="center">
-  <img src="imagenes/01_modelo_rviz.png" alt="Modelo del PhantomX Pincher X100 en RViz" width="550"><br>
+  <img src="imagenes/01_modelo_rviz.png" alt="Modelo del PhantomX Pincher X100 en RViz" width="700"><br>
   <em>Figura 1. Modelo del PhantomX Pincher X100 visualizado en RViz en postura de referencia.</em>
 </p>
 
@@ -46,7 +46,7 @@ En una prueba articular se parte de los ángulos indicados. En el trazado se par
 | Secuencial | Se cambiaron los ángulos uno por uno, desde la base hasta la pinza. | Cómo cambia el camino de la punta cuando el brazo pasa por posturas intermedias. |
 
 <p align="center">
-  <img src="imagenes/02_movimiento_simultaneo.png" alt="Prueba de movimiento simultáneo en RViz" width="550"><br>
+  <img src="imagenes/02_movimiento_simultaneo.png" alt="Prueba de movimiento simultáneo en RViz" width="700"><br>
   <em>Figura 2. Prueba de movimiento simultáneo en RViz.</em>
 </p>
 
@@ -69,7 +69,7 @@ En la cinemática inversa se parte del punto que debe alcanzar la punta y de la 
 Se guardaron ocho posturas con nombre en un archivo YAML y luego se reprodujeron en el mismo orden. Las tomas de terminal y RViz muestran dos partes distintas de la prueba: guardar las posiciones y volver a ejecutarlas.
 
 <p align="center">
-  <img src="imagenes/03_guardar_poses_termina.png" alt="Registro de poses guardadas en terminal" width="550"><br>
+  <img src="imagenes/03_guardar_poses_termina.png" alt="Registro de poses guardadas en terminal" width="700"><br>
   <em>Figura 3. Terminal mostrando el guardado de las poses en el archivo YAML.</em>
 </p>
 
@@ -78,7 +78,7 @@ Se guardaron ocho posturas con nombre en un archivo YAML y luego se reprodujeron
 Se definió un cuadrado con puntos cartesianos y se dibujó en RViz siguiendo el TCP. El trazo permite ver el recorrido de la punta aunque los ángulos de las articulaciones no se lean en pantalla.
 
 <p align="center">
-  <img src="imagenes/04_trazado_cuadrado_rviz.png" alt="Trazado virtual de un cuadrado en RViz" width="550"><br>
+  <img src="imagenes/04_trazado_cuadrado_rviz.png" alt="Trazado virtual de un cuadrado en RViz" width="700"><br>
   <em>Figura 4. Trazado del cuadrado en RViz siguiendo la punta de la pinza (TCP).</em>
 </p>
 
@@ -87,7 +87,7 @@ Se definió un cuadrado con puntos cartesianos y se dibujó en RViz siguiendo el
 El brazo ejecutó una secuencia de movimientos al ritmo de Pedro, con ocho golpes cortos durante el gesto de la pinza.
 
 <p align="center">
-  <img src="imagenes/05_coreografia_pincher_rviz.png" alt="Coreografía del PhantomX Pincher X100 en RViz" width="550"><br>
+  <img src="imagenes/05_coreografia_pincher_rviz.png" alt="Coreografía del PhantomX Pincher X100 en RViz" width="700"><br>
   <em>Figura 5. Postura del brazo en RViz durante la coreografía.</em>
 </p>
 
