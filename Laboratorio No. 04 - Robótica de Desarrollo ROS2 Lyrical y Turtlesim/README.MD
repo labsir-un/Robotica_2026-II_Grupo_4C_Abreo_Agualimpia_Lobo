@@ -334,7 +334,7 @@ A continuación se describen los comandos de introspección utilizados para vali
 
 ## 9. Video Explicativo
 
-- **Enlace al video:** *(Video de Youtube)*  
+- **Enlace al video:** *(https://youtu.be/_d_staw1T9o)*  
 
 
 ---
