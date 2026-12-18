@@ -30,9 +30,8 @@ La solución desarrollada implementa un **sistema líder-seguidor** compuesto po
 ```text
 Laboratorio No. 04 - Robótica de Desarrollo ROS2 Lyrical y Turtlesim/
 ├── README.md                                     # Documentación principal, diagramas Mermaid y evidencias
+├── Imagenes/                                     # Capturas de ejecución, consola y diagramas
 └── my_turtle_controller/                         # Workspace de ROS 2
-    ├── docs/
-    │   └── images/                               # Capturas de ejecución, consola y rqt_graph
     └── src/
         └── turtle_lab04/                         # Paquete ament_python
             ├── package.xml                       # Dependencias (rclpy, geometry_msgs, turtlesim, turtlesim_msgs, std_srvs)
@@ -309,30 +308,27 @@ A continuación se describen los comandos de introspección utilizados para vali
 5. **ros2 service list:** Despliega los servicios expuestos por los nodos activos (/spawn, /reset, /turtle1/set_pen, entre otros), evidenciando las interfaces síncronas/asíncronas empleadas para crear a turtle2, reiniciar el entorno y controlar el lápiz.  
 6. **rqt_graph:** Genera una representación visual interactiva del grafo de cómputo, mostrando cómo /turtle_controller comanda a turtle1 mientras /turtle_follower lee ambas poses y cierra el lazo de seguimiento sobre turtle2.
 
-### Capturas de Inspección y Grafo (my_turtle_controller/docs/images/)
+### Capturas de Inspección y Grafo (Imagenes/)
 
 | Comando / Herramienta | Evidencia |
 | :--- | :--- |
-| ros2 node list y ros2 topic list | ![Nodos y Tópicos](imagenes/comando topicos.jpeg) |
-| ros2 topic echo /turtle1/pose | ![Echo Pose](imagenes/Coordenadas pose de la tortuga.jpeg) |
-| ros2 topic info /turtle1/cmd_vel y ros2 service list | ![Info y Servicios](my_turtle_controller/docs/images/03_topic_info_service_list.png) |
-| rqt_graph (Arquitectura completa) | ![RQT Graph](my_turtle_controller/docs/images/04_rqt_graph.png) |
+| ros2 node list | ![Nodos](Imagenes/comando%20nodos.jpeg) |
+| ros2 topic list | ![Tópicos](Imagenes/comando%20topicos.jpeg) |
+| ros2 topic echo /turtle1/pose | ![Echo Pose](Imagenes/Coordenadas%20pose%20de%20la%20tortuga.jpeg) |
+| ros2 service list | ![Servicios](Imagenes/servicios.jpeg) |
 
 ---
 
 ## 8. Evidencias de Funcionamiento en Simulación
 
-### 8.1 Movimiento Manual y Figuras Geométricas (s, t, a)
+### 8.1 Diagrama 1
+![Diagrama 1](Imagenes/diagrama%201.png)
 
-![Movimiento Manual y Figuras](my_turtle_controller/docs/images/05_figuras_geometricas.png)
+### 8.2 Diagrama 2
+![Diagrama 2](Imagenes/diagrama2.png)
 
-### 8.2 Dibujo de Iniciales del Equipo (S, C, F, A, L)
-
-![Iniciales del Equipo](my_turtle_controller/docs/images/06_iniciales_equipo.png)
-
-### 8.3 Sistema Líder-Seguidor (turtle1 y turtle2)
-
-![Sistema Líder-Seguidor](my_turtle_controller/docs/images/07_lider_seguidor.png)
+### 8.3 Diagrama 3
+![Diagrama 3](Imagenes/diagrama3.png)
 
 ---
 
